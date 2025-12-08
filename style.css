@@ -22,24 +22,51 @@ a {
 }
 
 a:hover {
-
+  background-color: forestgreen;
+  font-size: 46px;
 }
 
 .one {
-
+  transition-property: background-color;
+  transition-duration: 2s;
 }
 
 .two {
-
+  transition-property: background-color;
+  transition-duration: 400ms;
 }
 
 .three {
-
+ /* transition-timing-function: ease-out;
+  transition-property: background-color;
+  transition-duration: 400ms;
+  transition-delay: 2000ms;*/
+  transition: background-color 400ms ease-out 200ms; /*shorthand*/
 }
 
 .four {
+  transition: background-color 400ms ease-out 200ms;
+  font-size: 800ms linear 100ms;
 }
 
 .five {
+  transition: all 400ms ease-out 200ms;
+}
 
+@keyframes scaleUp {
+  0%{
+    transform: scale(0.5);
+  }
+  100%{
+    transform: scale(1);
+  }
+}
+
+@keyframes flip {
+  0%{
+    transform: rotateY(0);
+  }
+  100%{
+    transform: rotateY(-180deg);
+  }
 }
